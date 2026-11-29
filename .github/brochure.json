@@ -1,0 +1,61 @@
+{
+  "$schema": "https://raw.githubusercontent.com/mindattic/MindAttic.Agency/main/shared/brochure/brochure.schema.json",
+  "kind": "game",
+  "tagline": "Six ways to walk a town across a ruined world.",
+  "summary": "TownWalker is a Unity 6 traversal lab about towns that walk the surface on giant legs. Six playable demos run the same expedition loop, so each way of crossing the map can be compared on feel, time-to-battle and taps per decision.",
+  "pitchTitle": "When home has legs",
+  "pitch": [
+    "The surface is overrun, so mankind lives on towns that walk on giant legs. Your party is one of the ground teams: you scan the horizon, pick a site, walk the town there or race ahead by bike, fight, and haul fuel and ore home. The town is your hub, and the shops move with you.",
+    "The open question is how that crossing should feel. TownWalker answers it by building it six different ways, from a fogged route map to a side-on stride across parallax landscapes, an isometric expanse, a spider town on insect legs, a low-poly 3D walker with IK legs and a real-time hex radar.",
+    "Every demo plays the same loop through one engine-free core model, so the comparison is like for like: scan, choose a site, walk or send the team, battle, haul home. Each logs time-to-next-battle and taps per decision, because traversal must stay a quick beat between battles, never the main event.",
+    "The walkers are physical and drawn from scratch: a four-legged cow-like rig and a frontless spider town on 3 to 6 legs with rigid-body spring legs, projected side-on or isometric in code. Everything is built in C# from one bootstrap scene."
+  ],
+  "audience": [
+    { "title": "Game designers", "text": "See six traversal styles for the same loop side by side, measured on time-to-battle and taps, before committing to one." },
+    { "title": "Unity developers", "text": "Read code-built walker rigs, Painter2D projection, IK legs, A* routing and a one-scene, all-C# project structure." },
+    { "title": "Players who like walking cities", "text": "Steer a lumbering town across a hostile surface and feel each approach for yourself." }
+  ],
+  "features": [
+    { "title": "Route Map", "text": "A fogged node graph in the spirit of FTL and Slay the Spire: walk the town along roads or send the bike ahead." },
+    { "title": "Horizon Strip", "text": "A side view where the walker strides across layered parallax landscapes." },
+    { "title": "Isometric Expanse", "text": "2.5D tap-to-walk over hilly isometric terrain; the four-legged walker turns in place, then strides." },
+    { "title": "Spider Town", "text": "The same isometric terrain walked by a frontless spider town on 3 to 6 insect legs, with rigid-body spring-leg physics." },
+    { "title": "3D Low-Poly Walker", "text": "Procedural terrain crossed by a walker whose legs plant their feet with inverse kinematics." },
+    { "title": "Radar Sectors", "text": "A real-time hex grid of fogged sectors revealed by the town's scanner." },
+    { "title": "One shared loop", "text": "Scan, choose a site, walk and/or send the team, battle, haul fuel and ore home: identical in every demo through the engine-free `Lab.Core` model." },
+    { "title": "Measured, not guessed", "text": "Each demo records time-to-next-battle and taps per decision, and an automated harness plays every demo's loop and screenshots it." },
+    { "title": "One hand, legs not wheels", "text": "Tap, hold or drag only. The town always walks with a visible gait; the bike is just the ground team's short hop." }
+  ],
+  "stepsTitle": "How every demo plays",
+  "steps": [
+    { "title": "Scan", "text": "The town's radar reveals sites: fuel depots, mines, wrecks, nests and passes, each with reward, danger and distance." },
+    { "title": "Choose", "text": "Pick a destination on the demo's own map, graph, hex grid or terrain." },
+    { "title": "Walk or send", "text": "Walk the whole town there, or send the ground team ahead by bike." },
+    { "title": "Haul home", "text": "Clear the site, then bring fuel and ore back and watch the gauge change." }
+  ],
+  "quickstart": {
+    "title": "Build and play",
+    "text": "Unity 6000.4.3f1 on Windows. Build the dev player, then let the harness play every demo's loop.",
+    "lang": "powershell",
+    "code": "powershell -File tools/build.ps1      # Build/Windows/TownWalker.exe\npython tools/labcheck.py              # plays each demo, screenshots to artifacts/labcheck"
+  },
+  "stack": ["C#", "Unity 6", "URP", "UI Toolkit", "Python harness"],
+  "ecosystem": {
+    "text": [
+      "TownWalker began as a traversal lab for the GridGame tactics RPG and is now its own project. It shares its player profile, session mute and headless test mode with every MindAttic Unity game through Unity.Shared.",
+      "Capture tooling comes from MindAttic.Media.Capture."
+    ],
+    "related": [
+      { "name": "GridGame.Unity", "text": "The tactics RPG where the lab started" },
+      { "name": "Unity.Shared", "text": "Profiles, mute and headless mode" },
+      { "name": "MindAttic.Media.Capture", "text": "Screenshot and video capture" }
+    ]
+  },
+  "status": {
+    "stage": "Prototype",
+    "headline": "Six demos playable; the verdict is next",
+    "text": "All six demos run on the shared loop and the harness drives them. An early timed comparison of five demos favoured Isometric with the Route Map; Spider Town and the spring-leg cow came after it. Battles are placeholders by design, and real fuel and economy rules wait until a direction is picked.",
+    "milestone": "TownWalker traversal lab verdict: every demo passes the harness, and a written comparison leads to a chosen traversal direction."
+  },
+  "callToAction": "Take a walking town for a stroll"
+}
