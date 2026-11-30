@@ -10,6 +10,7 @@ status: living
 > in the tree. `docs/RELEASE.md` says which part of this the current milestone delivers.
 
 ## 1. Product definition
+A **product** in `docs/ECOSYSTEM.md` (Games): the walking-town traversal lab and its chosen game.
 TownWalker is a Unity 6 (6000.4.3f1) project about towns that walk the surface on giant legs. Mankind lives on them
 because the surface is overrun; the player's party is a ground team that disembarks to fight and bring back fuel, and
 the town is the hub. It began as a traversal lab: six demos play the same scan → choose → walk/send → battle card →
@@ -87,7 +88,7 @@ Status is **built** (closed ticket, with evidence) or the milestone that deliver
   As a developer, I want labcheck to play each demo's loop over the automation server and save screenshots.
   Evidence: LabAutomation.cs, tools/labcheck.py.
 - **S4.1.2 Builds and run menu** — GGC-T77 — built
-  As a developer, I want Windows and Android builds and a run.ps1 that deploys to R: with a headless mode.
+  As a developer, I want Installed Windows and Android builds and a run.ps1 that deploys to R: with a headless mode.
   Evidence: 64e926e, 675cc2a, d081550, f41e997.
 - **S4.1.3 Capture and brochure** — GGC-T78 — built
   As the owner, I want sessions recordable through MindAttic.Media.Capture and the GitHub Page to be the shared brochure.
@@ -102,7 +103,7 @@ Status is **built** (closed ticket, with evidence) or the milestone that deliver
   As a developer, I want NUnit tests pinning scan cost, stranded walks, arrival, send range, battle loss and fuel caps.
 
 ### E6. Direction and delivery — GGC-T43 — MS-78
-#### F6.1 Windows players on R: — GGC-T46 — MS-78
+#### F6.1 Installed Windows players — GGC-T46 — MS-78
 - **T6.1.1 Debug and Release players deployed** — GGC-T41 — MS-78
   As the owner, I want both players at R:\MindAttic\Apps\TownWalker\{Debug,Release} through the shared run menu.
 #### F6.2 Traversal comparison — GGC-T47 — MS-78
@@ -150,6 +151,7 @@ Status is **built** (closed ticket, with evidence) or the milestone that deliver
 - Windows frame time is measured per demo in the comparison; the 1.0 APK must hold a playable frame rate on a phone.
 
 ## 6. Interfaces and dependencies
+- Platform repos used, by concern (`docs/ECOSYSTEM.md` §2.1): engine kits: Unity.Shared (profiles, settings, headless mode); shipping: the shared run menu. Installed players require Unity.Shared's stable package (MAU-T25).
 - **Unity.Shared:** --headless launch (`Start-Headless.ps1`).
 - **MindAttic.Media.Capture:** session recording.
 - **MindAttic.Agency run menu and brochure generator:** run.ps1 deploys to R:; the GitHub Page.
@@ -166,3 +168,4 @@ Status is **built** (closed ticket, with evidence) or the milestone that deliver
 | Date | Change to scope | Ticket |
 |---|---|---|
 | 2026-11-30 | Specification written from README, BIBLE, PLAN, code and the ticket history. MS-139 assumes the 2026-10-10 recommendation (Isometric + Route Map) wins the lab verdict; if the owner picks another style in MS-78, E8 is rewritten for it. | MAT-T385 |
+| 2026-11-30 | MAT-T462 source-to-sea pass: 1 renamed (renamed to capabilities (features named for an install path or an activity), summaries stripped of paths, scripts and class names), 0 buckets dissolved, 11 requires added (1 cross-repo to the Unity platform kits), 0 platform re-points (the game already uses the owner kits; links make the order explicit) | MAT-T473 |

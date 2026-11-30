@@ -62,11 +62,11 @@ _Nothing recorded yet._
 | GGC-T39 | 2026-11-24 | chore | closed | TownWalker uses the com.mindattic.media.capture Unity package | children done |
 | GGC-T40 | 2026-11-24 | chore | closed | TownWalker: Packages/manifest.json (and lock file) point at com.mindattic.media.capture; README.md and tools/harness.py name MindAttic.Media.Capture; compiles | 1bd97fa |
 | GGC-T41 | 2026-11-26 | feature | open | TownWalker: adopt (or confirm) the shared run menu over deploy-lib.ps1 Publish-Unity, run Redeploy, and confirm the Development (Debug) and Release Windows players land and start at R:\MindAttic\Apps\TownWalker\Debug and \Release; repoint anything in the repo still naming an old build path. Outcome: both players exist under R: and launch | — |
-| GGC-T42 | 2026-11-27 | feature | open | Every demo plays the shared Lab.Core loop cleanly and the loop model is correct | — |
+| GGC-T42 | 2026-11-27 | feature | open | Every demo plays the shared lab loop cleanly and the loop model is correct | — |
 | GGC-T43 | 2026-11-27 | feature | open | The lab is deployed and its comparison handed to the owner to pick a traversal direction | — |
 | GGC-T44 | 2026-11-27 | feature | open | labcheck passes for all six demos on the current build | — |
 | GGC-T45 | 2026-11-27 | feature | open | The engine-free LabSession loop behaves correctly at its edges, pinned by NUnit tests | — |
-| GGC-T46 | 2026-11-27 | feature | open | Debug and Release Windows players deployed to R:\MindAttic\Apps\TownWalker by run.ps1 | — |
+| GGC-T46 | 2026-11-27 | feature | open | Debug and Release Windows players install through the shared run menu and launch | — |
 | GGC-T47 | 2026-11-27 | feature | open | A written side-by-side comparison of all six demos with a recommendation, for the owner's pick | — |
 | GGC-T48 | 2026-11-27 | chore | open | Build the Windows player and run python tools/labcheck.py for routemap, horizon, iso, spider, lowpoly3d and hex; look at the screenshots, file and fix a ticket per failing check until all six pass, and record the passing run in README | — |
 | GGC-T49 | 2026-11-27 | docs | open | docs/COMPARISON.md: for each of the six demos (incl. Spider Town and the spring-leg cow since the 2026-10-10 comparison) time-to-battle, taps per decision, Windows frame time, labcheck screenshots and art/effort notes, ending with a recommended direction for the owner to sign off | — |
@@ -114,4 +114,4 @@ _Nothing recorded yet._
 | GGC-T91 | 2026-11-30 | feature | open | As a player, after a haul the team boards the town and a one-hand hub screen shows fuel, ore and the next scan | — |
 | GGC-T92 | 2026-11-30 | feature | open | A CC0 asset pass, Android build, docs current and the owner sign-off | — |
 | GGC-T93 | 2026-11-30 | feature | open | As a player, terrain props and the town body use credited CC0 assets (Kenney, Quaternius) where the procedural look is too plain | — |
-| GGC-T94 | 2026-11-30 | feature | open | As the owner, I play the 1.0 Release player and APK end to end and record the verdict, with docs/SPEC.md and docs/BIBLE.md current | — |
+| GGC-T94 | 2026-11-30 | feature | open | As the owner, I play the 1.0 Release player and the Android build end to end and record the verdict, with the docs current | — |
