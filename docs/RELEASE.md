@@ -35,10 +35,10 @@ battle placeholder → haul loop so traversal styles can be compared on feel, ti
 | 800 | GGC-T43 Direction and delivery | Players on R: and the written comparison for the owner's pick | GGC-T46 Windows players on R: (890: GGC-T41), GGC-T47 Traversal comparison (880: GGC-T49) |
 
 ## 5. Out of scope (not before this milestone)
-- Real battles, fuel and stranding rules, economy (PLAN.md: developed only after a direction is picked).
-- Art passes, CC0 asset imports, Android/WebGL release builds.
-- Porting anything to GridGameGaiden.
-- Audit-generated unit-test sweeps, generic cleanups and open-ended bughunts.
+- Fuel and stranding rules, the town hub, a CC0 asset pass and the Android release: these come next, in MS-139
+  "TownWalker 1.0: the walking-town traversal prototype" (docs/SPEC.md §7), once the owner picks the direction.
+- Permanent exclusions (real battles, wheels or trains, licensed art, porting to GridGameGaiden, WebGL and store
+  releases, audit sweeps) are on docs/SPEC.md §2.2 "Never in the product".
 
 ## 6. Current verified state
 - Six demos on the shared `Lab.Core` loop; labcheck drives all six (tools/labcheck.py).
@@ -50,3 +50,6 @@ battle placeholder → haul loop so traversal styles can be compared on feel, ti
 ## 7. Decision record
 - 2026-11-27 — charter drafted from README/AGENTS/docs/PLAN.md and the open tickets; Legion vote: Approve, 9/9 voters (plurality quorum reached, consensus 1.0); no dissent (all voters routed through the xai provider).
 - Triage: 9 open → done 0, duplicate 0, wont-do 7 (GGC-T5, T6, T7 test nice-to-haves; T11, T12, T13 sweeps; T38 bughunt), kept 2 (GGC-T4, GGC-T41), new tasks 2 (GGC-T48, GGC-T49).
+- 2026-11-30 — MAT-T360 consolidation: 11 open → done 0, superseded 0, wont-do 0, kept 11 (GGC-T52 runs with
+  GridGame.Unity's rename, GG-T2261); spec: built 17, active 10, next milestones 7 stories (MS-139). The complete
+  product is docs/SPEC.md.

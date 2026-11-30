@@ -24,6 +24,12 @@ traversal must be a quick beat between them.
 | 3D Low-Poly Walker | Procedural terrain and an IK-legged walker |
 | Radar Sectors | Real-time hex fog grid |
 
+## Scope
+
+The complete product, every epic, feature and story, built or not, is in [SPEC.md](SPEC.md). The current finish
+line, the traversal lab verdict (MS-78), is in [RELEASE.md](RELEASE.md); after it comes TownWalker 1.0 (MS-139), the
+chosen traversal with fuel, stranding and a town hub.
+
 ## Build, run and check
 
 ```

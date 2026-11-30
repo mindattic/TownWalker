@@ -70,3 +70,48 @@ _Nothing recorded yet._
 | GGC-T47 | 2026-11-27 | feature | open | A written side-by-side comparison of all six demos with a recommendation, for the owner's pick | — |
 | GGC-T48 | 2026-11-27 | chore | open | Build the Windows player and run python tools/labcheck.py for routemap, horizon, iso, spider, lowpoly3d and hex; look at the screenshots, file and fix a ticket per failing check until all six pass, and record the passing run in README | — |
 | GGC-T49 | 2026-11-27 | docs | open | docs/COMPARISON.md: for each of the six demos (incl. Spider Town and the spring-leg cow since the 2026-10-10 comparison) time-to-battle, taps per decision, Windows frame time, labcheck screenshots and art/effort notes, ending with a recommended direction for the owner to sign off | — |
+| GGC-T50 | 2026-11-27 | feature | wont-do | MS-78 check #2 (exists) fails: Release player on R: | portfolio reset: covered by the milestone's own tasks; the check passes when they are done (steward does not re-propose a declined check ticket) |
+| GGC-T51 | 2026-11-29 | feature | closed | Replace the README-rendered GitHub Page with a marketing brochure (.github/brochure.json, shared Agency generator, MAT-T356) | 911f6c5 |
+| GGC-T52 | 2026-11-29 | chore | open | COORDINATE: point TownWalker's references to GridGame.Unity (and GridGame.Studio, Assets/GridGame, the package id if changed) at the new Convergence names | — |
+| GGC-T53 | 2026-11-29 | chore | closed | README.md becomes the standard short pointer to the repo's MindAttic docs wiki page; its full content moves to docs/overview.md, the wiki front page (MAT-T355) | — |
+| GGC-T54 | 2026-11-30 | feature | closed | Towns walk on visible legs: a four-legged cow walker and a three-to-six-legged spider town, drawn and simulated from scratch | built: MAT-T385 spec |
+| GGC-T55 | 2026-11-30 | feature | closed | A four-legged walking town with two-bone legs, planted hooves and spring-leg physics | built: MAT-T385 spec |
+| GGC-T56 | 2026-11-30 | feature | closed | As a player, the town walks on four two-bone legs in a diagonal-pair gait with foot planting, bob and sway, drawn side-on or isometric with Painter2D | built: Assets/Lab/App/Walker/WalkerRig2D.cs |
+| GGC-T57 | 2026-11-30 | feature | closed | As a player, each leg samples the terrain, hooves plant flat and the town turns gradually in place before striding | built: 5d97af5 (GGC-T15), 14abbef (GGC-T19) |
+| GGC-T58 | 2026-11-30 | feature | closed | As a player, the hull rides on simulated spring legs with rigid-body lift, roll and pitch instead of a scripted bob | built: 14abbef (GGC-T19) |
+| GGC-T59 | 2026-11-30 | feature | closed | A radially symmetric spider town on three to six insect legs | built: MAT-T385 spec |
+| GGC-T60 | 2026-11-30 | feature | closed | As a player, a spider town on 3-6 legs walks the iso expanse with a static-stability-checked gait, feet planting on every terrain step | built: ffa6881 (GGC-T18) |
+| GGC-T61 | 2026-11-30 | feature | closed | One engine-free loop every demo plays, so traversal styles compare like for like | built: MAT-T385 spec |
+| GGC-T62 | 2026-11-30 | feature | closed | Scan, choose, walk or send, battle card and haul in pure C# | built: MAT-T385 spec |
+| GGC-T63 | 2026-11-30 | feature | closed | As a player, I scan, pick a site, walk the town or send the team by bike, face a battle card and haul fuel home, the same in every demo | built: Assets/Lab/Core (Town.cs, World.cs), Tests/Core.Tests loop tests |
+| GGC-T64 | 2026-11-30 | feature | closed | As a developer, A* routes over node graphs and hex grids with symmetric, capped route graphs and no isolated site | built: Assets/Lab/Core/Routing.cs, 49e1a64 (GGC-T3) |
+| GGC-T65 | 2026-11-30 | feature | closed | Every demo reports time-to-battle and taps per decision | built: MAT-T385 spec |
+| GGC-T66 | 2026-11-30 | feature | closed | As the owner, the lab menu scoreboard shows each demo time-to-battle and taps per decision | built: LabSession metrics, lab menu scoreboard (LabApp.cs) |
+| GGC-T67 | 2026-11-30 | feature | closed | Six playable traversal styles behind one lab menu | built: MAT-T385 spec |
+| GGC-T68 | 2026-11-30 | feature | closed | Route Map, Horizon Strip, Isometric Expanse, Spider Town, 3D Low-Poly Walker and Radar Sectors | built: MAT-T385 spec |
+| GGC-T69 | 2026-11-30 | feature | closed | As a player, I walk the town along fogged node-graph roads or send the bike within its range ring | built: RouteMap demo (LabApp.cs) |
+| GGC-T70 | 2026-11-30 | feature | closed | As a player, the walker strides across parallax side-view landscapes while I hold | built: Horizon demo |
+| GGC-T71 | 2026-11-30 | feature | closed | As a player, I tap anywhere on hilly iso terrain and the town turns and walks there by A* | built: Iso demo, 14abbef |
+| GGC-T72 | 2026-11-30 | feature | closed | As a player, an IK-legged walker climbs a procedural 3D terrain with a one-finger orbit that never counts as a tap | built: LowPoly3D demo, 64e926e (GGC-T31) |
+| GGC-T73 | 2026-11-30 | feature | closed | As a player, the town walks a real-time hex fog grid toward the chosen hex and I can retarget anytime | built: Hex demo |
+| GGC-T74 | 2026-11-30 | feature | closed | The lab checks itself and builds, deploys and runs from scripts | built: MAT-T385 spec |
+| GGC-T75 | 2026-11-30 | feature | closed | An automation server, labcheck, builds and the shared run menu | built: MAT-T385 spec |
+| GGC-T76 | 2026-11-30 | feature | closed | As a developer, labcheck plays each demo loop over the automation server and saves screenshots | built: LabAutomation.cs, tools/labcheck.py |
+| GGC-T77 | 2026-11-30 | feature | closed | As a developer, tools/build.ps1 builds Windows and Android, and run.ps1 deploys to R: with a headless mode | built: 64e926e, 675cc2a, d081550, f41e997 |
+| GGC-T78 | 2026-11-30 | feature | closed | As the owner, MindAttic.Media.Capture records sessions and the GitHub Page is the shared brochure | built: 1bd97fa (GGC-T40), 911f6c5 (GGC-T51) |
+| GGC-T79 | 2026-11-30 | feature | closed | As the owner, five demos were timed and Isometric plus Route Map recommended (2026-10-10) | built: 237ee53 |
+| GGC-T80 | 2026-11-30 | feature | open | Fuel makes every walk-or-send choice matter and running dry has a cost | — |
+| GGC-T81 | 2026-11-30 | feature | open | Walking, scanning and bike sends spend fuel; hauls refill it | — |
+| GGC-T82 | 2026-11-30 | feature | open | As a player, walking the town costs more fuel than sending the bike, scans cost fuel, and the route panel shows the cost before I commit | — |
+| GGC-T83 | 2026-11-30 | feature | open | As a player, a won expedition hauls fuel and ore home, capped at the tank, and the gauge shows the change | — |
+| GGC-T84 | 2026-11-30 | feature | open | An empty tank strands the town until the team recovers it | — |
+| GGC-T85 | 2026-11-30 | feature | open | As a player, a town that runs dry stops walking and I can only send the team to a nearby site to bring fuel back | — |
+| GGC-T86 | 2026-11-30 | feature | open | The recommended Isometric Expanse with a Route Map overview becomes the one game view, with the town as hub | — |
+| GGC-T87 | 2026-11-30 | feature | open | Iso tap-to-walk is the main view and a one-tap Route Map overview plans long hops | — |
+| GGC-T88 | 2026-11-30 | feature | open | As a player, the game opens in the Isometric Expanse with the cow walker, and the lab menu stays only as a developer option | — |
+| GGC-T89 | 2026-11-30 | feature | open | As a player, one tap switches to a fogged Route Map of the same world to plan long walks, and one tap returns | — |
+| GGC-T90 | 2026-11-30 | feature | open | Between expeditions the town is the hub the team returns to | — |
+| GGC-T91 | 2026-11-30 | feature | open | As a player, after a haul the team boards the town and a one-hand hub screen shows fuel, ore and the next scan | — |
+| GGC-T92 | 2026-11-30 | feature | open | A CC0 asset pass, Android build, docs current and the owner sign-off | — |
+| GGC-T93 | 2026-11-30 | feature | open | As a player, terrain props and the town body use credited CC0 assets (Kenney, Quaternius) where the procedural look is too plain | — |
+| GGC-T94 | 2026-11-30 | feature | open | As the owner, I play the 1.0 Release player and APK end to end and record the verdict, with docs/SPEC.md and docs/BIBLE.md current | — |
