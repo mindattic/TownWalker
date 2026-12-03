@@ -115,3 +115,7 @@ _Nothing recorded yet._
 | GGC-T92 | 2026-11-30 | feature | open | A CC0 asset pass, Android build, docs current and the owner sign-off | — |
 | GGC-T93 | 2026-11-30 | feature | open | As a player, terrain props and the town body use credited CC0 assets (Kenney, Quaternius) where the procedural look is too plain | — |
 | GGC-T94 | 2026-11-30 | feature | open | As the owner, I play the 1.0 Release player and the Android build end to end and record the verdict, with the docs current | — |
+| GGC-T95 | 2026-12-03 | fix | open | Use the Release folder: one flat Release deploy, no C:\Apps or Debug/Release paths (MAT-T550) | — |
+| GGC-T96 | 2026-12-03 | chore | open | Where a non-epic ticket filed without a parent is seated and flagged, so none enters the plan unseated; move its children to where they really belong | — |
+| GGC-T97 | 2026-12-03 | chore | open | Where a non-epic ticket filed without a parent is seated and flagged, so none enters the plan unseated; move its children to where they really belong | — |
+| GGC-T98 | 2026-12-03 | fix | open | Use the Release folder: one flat Release deploy, no C:\Apps or Debug/Release paths (MAT-T550) | — |

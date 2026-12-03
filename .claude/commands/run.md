@@ -1,5 +1,5 @@
 ---
-description: Launch the deployed TownWalker Release build from R:\MindAttic\Apps.
+description: Launch the deployed TownWalker Release build from the Release folder (<Release folder>\TownWalker).
 argument-hint: ""
 allowed-tools: Read, Bash, PowerShell
 ---
@@ -13,7 +13,7 @@ copy — don't search for a launch pattern, just start it:
 powershell -NoProfile -ExecutionPolicy Bypass -File run.ps1 -RunRelease
 ```
 
-If nothing is deployed yet, say so and point at `/deploy` (it builds the copy this launches) —
+If nothing is deployed yet, say so and point at `/release` (it builds the copy this launches) —
 don't fall back to running the Unity Editor or a dev build instead.
 
 This is a mechanical launch, not project work — it needs no workflow ticket, no orchestrator

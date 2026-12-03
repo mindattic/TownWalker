@@ -1,6 +1,6 @@
 <#
 .SYNOPSIS
-  Deploys the current build to R:\MindAttic\Apps\TownWalker, then offers Normal Play, Demo +
+  Deploys the current build to <Release folder>\TownWalker, then offers Normal Play, Demo +
   Capture, or Quit, run from the Release copy.
 .NOTES
   Always redeploys from source first (the repo-root run.ps1 -Redeploy), so this never runs a stale build.
@@ -15,7 +15,8 @@ try {
     exit 1
 }
 
-$exe = "R:\MindAttic\Apps\TownWalker\Release\TownWalker.exe"
+. (Join-Path $PSScriptRoot "..\..\mindattic-agent-standard\shared\paths.ps1")
+$exe = Join-Path (Join-Path (Get-MindAtticRelease) "TownWalker") "TownWalker.exe"
 if (-not (Test-Path $exe)) {
     Write-Host "Deploy reported success but $exe is missing." -ForegroundColor Red
     exit 1

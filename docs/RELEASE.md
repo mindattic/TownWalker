@@ -15,16 +15,16 @@ battle placeholder → haul loop so traversal styles can be compared on feel, ti
 
 ## 2. The milestone: TownWalker traversal lab verdict {#milestone}
 - **Milestone:** MS-78, "TownWalker traversal lab verdict"
-- **Published means:** internal Windows players on `R:\MindAttic\Apps\TownWalker\{Debug,Release}` (run.ps1);
+- **Published means:** an internal Windows Release player in `<Release folder>\TownWalker\` (run.ps1);
   not shipped to a store.
 - **The natural stopping point:** docs/PLAN.md defines the lab's deliverable: every demo playable on the shared
   loop, then a side-by-side comparison with a recommendation, and the owner picks a direction. When the six
-  demos pass labcheck, the players are on R:, and the comparison (now including Spider Town) is written and
+  demos pass labcheck, the player is deployed, and the comparison (now including Spider Town) is written and
   signed off, the lab has done its job; building the chosen direction is a new milestone.
 
 ## 3. Done when (acceptance checks)
 1. build — the Windows player builds (`run.ps1 -Redeploy`).
-2. exists — `R:\MindAttic\Apps\TownWalker\Release\TownWalker.exe`.
+2. exists — `<Release folder>\TownWalker\TownWalker.exe`.
 3. harness — `python tools/labcheck.py` passes for all six demos.
 4. signoff — the owner reads docs/COMPARISON.md and records the chosen traversal direction.
 

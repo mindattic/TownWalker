@@ -28,10 +28,10 @@ dotnet test Tests/Core.Tests                           # the engine-free core (w
 python tools/make_lab_icons.py                         # pixel icons (game-icons.net, CC BY 3.0)
 run.bat  /  powershell -File run.ps1                    # menu: 1 Redeploy, 2 Run Debug, 3 Run Release (13 = Deploy & Run)
 ```
-`run.ps1` is the MindAttic standard launcher (`Invoke-AppRun`, kind unity): it deploys to
-`R:\MindAttic\Apps\TownWalker\Debug` and `\Release`. `/deploy` and `/run` are project-owned commands
-(`.claude/commands/`) that run `run.ps1 -Redeploy` and `run.ps1 -RunRelease` — mechanical
-utilities, not project work, so they run instantly with no ticket or pace-gate hold.
+`run.ps1` is the MindAttic standard launcher (`Invoke-AppRun`, kind unity): it deploys one flat
+Release player to `<Release folder>\TownWalker\` (Run Debug opens the project in the Unity Editor). The global
+`/release` runs `run.ps1 -Redeploy`; `/run` is a project-owned command (`.claude/commands/`) that runs
+`run.ps1 -RunRelease` — mechanical utilities, not project work, so they run instantly with no ticket or pace-gate hold.
 
 ## Map
 - `Assets/Lab/Core` — engine-free model (world, town, routing, hex) backing every demo

@@ -17,7 +17,7 @@ the town is the hub. It began as a traversal lab: six demos play the same scan �
 haul loop so traversal styles can be compared on feel, time-to-battle and taps per decision. The finished product
 builds out the chosen direction (the Isometric Expanse with a Route Map overview, recommended by the 2026-10-10
 comparison) into a one-hand walking-town traversal prototype with fuel and stranding rules and a town hub, shipped
-as a Windows player on R:\MindAttic\Apps\TownWalker and an Android APK. Battles stay a placeholder card.
+as a Windows player in <Release folder>\TownWalker and an Android APK. Battles stay a placeholder card.
 
 ## 2. Scope boundary
 ### 2.1 In the product
@@ -104,8 +104,8 @@ Status is **built** (closed ticket, with evidence) or the milestone that deliver
 
 ### E6. Direction and delivery — GGC-T43 — MS-78
 #### F6.1 Installed Windows players — GGC-T46 — MS-78
-- **T6.1.1 Debug and Release players deployed** — GGC-T41 — MS-78
-  As the owner, I want both players at R:\MindAttic\Apps\TownWalker\{Debug,Release} through the shared run menu.
+- **T6.1.1 Release player deployed** — GGC-T41 — MS-78
+  As the owner, I want the Release player at <Release folder>\TownWalker (one flat copy) through the shared run menu.
 #### F6.2 Traversal comparison — GGC-T47 — MS-78
 - **S6.2.1 First timed comparison** — GGC-T79 — built
   Five demos timed; Isometric + Route Map recommended (237ee53, 2026-10-10).
