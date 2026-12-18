@@ -8,10 +8,10 @@ using UnityEngine.UIElements;
 namespace Lab.App
 {
     /// <summary>
-    /// Attract mode (start with <c>-demo</c>) — this is the tour, the same flag name used for it in
-    /// every MindAttic Unity project: cycles every traversal demo, playing the shared loop (scan →
-    /// select → walk/send → battle → haul) on its own so a first-time viewer gets a feel for every PoC
-    /// without touching anything. Loops the whole catalog until a tap hands control back to the player.
+    /// Attract mode (start with <c>--tour</c>, or the older <c>-demo</c>) — the filmable tour: cycles every
+    /// traversal demo, playing the shared loop (scan → select → walk/send → battle → haul) on its own so a first-time viewer gets a feel for every PoC
+    /// without touching anything. Loops the whole catalog until a tap or key hands control back to the player;
+    /// Esc quits.
     /// </summary>
     public sealed class LabDemoMode : MonoBehaviour
     {
@@ -24,7 +24,7 @@ namespace Lab.App
         public static void TryStart(LabApp app)
         {
             var args = Environment.GetCommandLineArgs();
-            if (Array.IndexOf(args, "-demo") < 0) return;
+            if (Array.IndexOf(args, "-demo") < 0 && Array.IndexOf(args, "--tour") < 0) return;
             var s = app.gameObject.AddComponent<LabDemoMode>();
             s.app = app;
             // Registered here, not OnEnable: AddComponent() calls OnEnable synchronously, before `app` is assigned.
@@ -37,6 +37,13 @@ namespace Lab.App
             if (cancelled) return;
             cancelled = true;
             Debug.Log("[Demo] cancelled — handing control back");
+        }
+
+        private void Update()
+        {
+            if (cancelled) return;
+            if (Input.GetKeyDown(KeyCode.Escape)) { Debug.Log("[Demo] Esc — quitting"); Application.Quit(); return; }
+            if (Input.anyKeyDown) { cancelled = true; Debug.Log("[Demo] cancelled — handing control back"); }
         }
 
         private IEnumerator Run()

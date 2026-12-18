@@ -70,8 +70,16 @@ namespace Lab.App
 
         public virtual void Unmount() { }
 
+        private float stride;
+
         public void Tick(float dt)
         {
+            if (L.Phase == LoopPhase.Walking)
+            {
+                stride -= dt;
+                if (stride <= 0f) { stride = 0.6f; LabAudio.Play(Sfx.Stomp, 0.7f, 0.9f + (Time.frameCount % 2) * 0.15f); }
+            }
+            else stride = 0f;
             if (L.Tick(dt))
             {
                 OnArrived();
@@ -82,7 +90,11 @@ namespace Lab.App
             RefreshHud();
         }
 
-        protected virtual void OnArrived() => Toast(L.Town.Stranded ? "Out of fuel — the town is stranded" : "The town settles on its legs");
+        protected virtual void OnArrived()
+        {
+            LabAudio.Play(L.Town.Stranded ? Sfx.Stranded : Sfx.Settle, 0.6f);
+            Toast(L.Town.Stranded ? "Out of fuel — the town is stranded" : "The town settles on its legs");
+        }
 
         // ── Actions (also driven by the automation server) ────────────────────
 
@@ -99,12 +111,14 @@ namespace Lab.App
             L.Tap();
             bool canScan = L.Town.Fuel >= L.Town.ScanCost; // checked before the scan spends its fuel
             int n = L.Scan();
+            LabAudio.Play(canScan ? Sfx.Scan : Sfx.Denied, 0.6f);
             OnScanned(n);
             Toast(!canScan ? "Not enough fuel to run the radar" : $"Radar: {n} new site{(n == 1 ? "" : "s")}");
         }
 
         public void Select(Site s)
         {
+            if (s != null && s != Selected) LabAudio.Play(Sfx.Select, 0.5f);
             Selected = s;
             BuildSitePanel();
         }
@@ -130,7 +144,8 @@ namespace Lab.App
             if (Busy || Selected == null) return;
             L.Tap();
             var ex = L.Send(Selected);
-            if (ex == null) { Toast(Selected.Cleared ? "Already cleared" : "Out of bike range — walk the town closer"); return; }
+            if (ex == null) { LabAudio.Play(Sfx.Denied, 0.6f); Toast(Selected.Cleared ? "Already cleared" : "Out of bike range — walk the town closer"); return; }
+            LabAudio.Play(Sfx.Rev, 0.6f);
             App.StartCoroutine(RunExpedition(ex));
         }
 
@@ -142,7 +157,7 @@ namespace Lab.App
             top.pickingMode = PickingMode.Position;
             Ui.Abs(top, 16, 16, LabApp.DesignWidth - 32);
             var row = Ui.El("row", top);
-            Ui.Button("‹", () => App.ShowMenu(), "btn--small btn--icon", row).name = "back";
+            Ui.Button("‹", () => { LabAudio.Play(Sfx.Back, 0.5f); App.ShowMenu(); }, "btn--small btn--icon", row).name = "back";
             var title = Ui.Text(Title, "h2 grow", row);
             title.style.marginLeft = 16;
             resLabel = Ui.Text("", "small gold", row);
@@ -261,6 +276,7 @@ namespace Lab.App
             for (int i = 0; i < ex.RoadFights; i++)
             {
                 caption.text = $"Road fight {i + 1}/{ex.RoadFights} — monsters on the trail!";
+                LabAudio.Play(Sfx.Clash, 0.55f);
                 yield return Tween.Wait(0.45f);
             }
             ride.RemoveFromHierarchy();
@@ -280,6 +296,7 @@ namespace Lab.App
             for (int i = 0; i < total; i++)
             {
                 line.text = i < ex.Site.Waves ? $"Wave {i + 1}/{ex.Site.Waves}" : "BOSS";
+                LabAudio.Play(i < ex.Site.Waves ? Sfx.Clash : Sfx.Boss, i < ex.Site.Waves ? 0.55f : 0.7f);
                 yield return Tween.Wait(0.4f);
             }
             card.RemoveFromHierarchy();
@@ -288,6 +305,7 @@ namespace Lab.App
             L.EndBattle(true);
             ExpeditionsRun++;
             OnSiteCleared(site);
+            LabAudio.Play(Sfx.Haul, 0.6f);
             Toast($"Haul home: +{site.Fuel} fuel{(site.Ore > 0 ? $", +{site.Ore} ore" : "")}{(site.Scrap > 0 ? $", +{site.Scrap} scrap" : "")}");
             Selected = null;
             BuildSitePanel();

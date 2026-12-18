@@ -56,6 +56,7 @@ namespace Lab.App
             Camera.clearFlags = CameraClearFlags.SolidColor;
             Camera.backgroundColor = new Color(0.04f, 0.05f, 0.09f);
             Camera.cullingMask = 0;
+            LabAudio.Install(gameObject);
             BuildPanel();
             ShowMenu();
             // GGC-T32: --headless has nobody to click the menu, so open the first demo as an ordinary session.

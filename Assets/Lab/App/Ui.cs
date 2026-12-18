@@ -51,7 +51,7 @@ namespace Lab.App
 
         public static Button Button(string text, Action onClick, string classes = null, VisualElement parent = null)
         {
-            var b = new Button(() => onClick?.Invoke()) { text = text };
+            var b = new Button(() => { LabAudio.Play(Sfx.Click, 0.4f); onClick?.Invoke(); }) { text = text };
             b.AddToClassList("btn");
             AddClasses(b, classes);
             parent?.Add(b);
