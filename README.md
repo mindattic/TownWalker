@@ -2,7 +2,7 @@
 # TownWalker
 
 <!-- mindattic:showcase -->
-**[&#9654; Watch the tour and see screenshots on mindattic.com](https://mindattic.com/projects/townwalker/)**
+[![TownWalker tour](https://mindattic.com/projects/townwalker/shots/townwalker-shot-00.jpg)](https://mindattic.com/projects/townwalker/)
 <!-- /mindattic:showcase -->
 
 Unity 6 traversal lab for GridGameGaiden: several demos of how a town that walks on giant legs crosses a monster-overrun surface (scan, pick a site, walk the town or send the ground team by bike, battle, haul fuel home), compared on feel, time-to-battle and taps per decision.
