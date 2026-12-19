@@ -1,6 +1,10 @@
 <!-- mindattic:readme-pointer v1 | Generated from MindAttic.Agency/shared/readme-pointer (MAT-T355). The documentation lives on the MindAttic wiki; this repo's former README is docs/overview.md, which the wiki uses as its front page. Edit docs/, not this file. -->
 # TownWalker
 
+<!-- mindattic:showcase -->
+**[&#9654; Watch the tour and see screenshots on mindattic.com](https://mindattic.com/projects/townwalker/)**
+<!-- /mindattic:showcase -->
+
 Unity 6 traversal lab for GridGameGaiden: several demos of how a town that walks on giant legs crosses a monster-overrun surface (scan, pick a site, walk the town or send the ground team by bike, battle, haul fuel home), compared on feel, time-to-battle and taps per decision.
 
 ## [Read the documentation &rarr;](https://mindattic.com/wiki/docs/index.php?title=TownWalker)
