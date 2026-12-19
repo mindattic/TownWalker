@@ -25,6 +25,9 @@ namespace Lab.App
         {
             var args = Environment.GetCommandLineArgs();
             if (Array.IndexOf(args, "-demo") < 0 && Array.IndexOf(args, "--tour") < 0) return;
+            // GGC-T106: the player is built with Run In Background off, so it froze to a blank window the moment the
+            // tour recorder took focus. A tour plays to be filmed, focused or not.
+            Application.runInBackground = true;
             var s = app.gameObject.AddComponent<LabDemoMode>();
             s.app = app;
             // Registered here, not OnEnable: AddComponent() calls OnEnable synchronously, before `app` is assigned.
