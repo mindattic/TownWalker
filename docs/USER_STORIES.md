@@ -115,7 +115,16 @@ _Nothing recorded yet._
 | GGC-T92 | 2026-11-30 | feature | open | A CC0 asset pass, Android build, docs current and the owner sign-off | — |
 | GGC-T93 | 2026-11-30 | feature | open | As a player, terrain props and the town body use credited CC0 assets (Kenney, Quaternius) where the procedural look is too plain | — |
 | GGC-T94 | 2026-11-30 | feature | open | As the owner, I play the 1.0 Release player and the Android build end to end and record the verdict, with the docs current | — |
-| GGC-T95 | 2026-12-03 | fix | open | Use the Release folder: one flat Release deploy, no C:\Apps or Debug/Release paths (MAT-T550) | — |
+| GGC-T95 | 2026-12-03 | fix | closed | Use the Release folder: one flat Release deploy, no C:\Apps or Debug/Release paths (MAT-T550) | db6d345 |
 | GGC-T96 | 2026-12-03 | chore | open | Where a non-epic ticket filed without a parent is seated and flagged, so none enters the plan unseated; move its children to where they really belong | — |
-| GGC-T97 | 2026-12-03 | chore | open | Where a non-epic ticket filed without a parent is seated and flagged, so none enters the plan unseated; move its children to where they really belong | — |
-| GGC-T98 | 2026-12-03 | fix | open | Use the Release folder: one flat Release deploy, no C:\Apps or Debug/Release paths (MAT-T550) | — |
+| GGC-T97 | 2026-12-03 | chore | closed | Where a non-epic ticket filed without a parent is seated and flagged, so none enters the plan unseated; move its children to where they really belong | children done |
+| GGC-T98 | 2026-12-03 | fix | wont-do | Use the Release folder: one flat Release deploy, no C:\Apps or Debug/Release paths (MAT-T550) | duplicate of GGC-T95 (db6d345) |
+| GGC-T99 | 2026-12-17 | feature | closed | App icon in assets (icon.ico, icon.png, icon-1024.png), drawn by MindAttic.Agency shared/make-app-icon.ps1; part of MAT-T703 | 23eb7bc |
+| GGC-T100 | 2026-12-17 | chore | closed | Where a non-epic ticket filed without a parent is seated and flagged, so none enters the plan unseated; move its children to where they really belong | children done |
+| GGC-T101 | 2026-12-17 | feature | open | Intake works as one: wire its features together and prove the epic's acceptance end to end | — |
+| GGC-T102 | 2026-12-17 | feature | closed | Player icon set to Assets/icon-1024.png (Player Settings > Icon, every Standalone size), so the built game stops showing Unity's default icon; part of MAT-T703 | fa252a0 |
+| GGC-T103 | 2026-12-17 | chore | closed | Where a non-epic ticket filed without a parent is seated and flagged, so none enters the plan unseated; move its children to where they really belong | children done |
+| GGC-T104 | 2026-12-18 | feature | closed | Tour flag (--tour) starts the attract tour (was -demo only), Esc quits, any key or tap hands back; run menu gets [3] Tour. Procedural SFX (the lab had no audio): button click, back, site select, radar scan, denied, town footsteps, settle, stranded alarm, bike rev, road/wave clash, boss hit, haul chime. | 178d760 |
+| GGC-T105 | 2026-12-18 | chore | closed | Where a non-epic ticket filed without a parent is seated and flagged, so none enters the plan unseated; move its children to where they really belong | children done |
+| GGC-T106 | 2026-12-19 | fix | closed | TownWalker --tour shows a black screen for the whole 150 s tour (TourGroup run 20261218-221033): the tour must play the game visibly (part of MAT-T721) | 0d883b2 |
+| GGC-T107 | 2026-12-19 | chore | closed | Where a non-epic ticket filed without a parent is seated and flagged, so none enters the plan unseated; move its children to where they really belong | children done |
