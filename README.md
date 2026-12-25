@@ -14,3 +14,7 @@ Everything about TownWalker (what it is, how to set it up, configure and use it,
 - **Documentation:** [MindAttic wiki: TownWalker](https://mindattic.com/wiki/docs/index.php?title=TownWalker)
 - **Project page:** [mindattic.github.io/TownWalker](https://mindattic.github.io/TownWalker/)
 - **Documentation source:** the [`docs/`](docs/) folder of this repository, published to the wiki automatically
+
+## Last passing lab check
+
+2026-12-25, commit `9808a30`, Windows development build: `python tools/labcheck.py` passed 64/64 checks for all six demos (routemap, horizon, iso, spider, lowpoly3d, hex).
